@@ -8,12 +8,12 @@ The motor tracker libraries are developed in c++ in Visual Studio for both x64 a
 
 Once in Labview, right click on the block diagram area where you want to add the library. Go to _Connectivity > Libraries & Executables > Call Library Function Node_. Double click the new function node and locate the library you want to add in the _Library name or path_ box. If your library was compiled properly you should see it in the drop down menu _Function name_ as seen below. 
 
-![Figure 1](https://imgur.com/ryP8HkP)
+![Figure 1](https://imgur.com/ryP8HkP.png)
 
 You will notice that there is a function description that seems nonsensical in the _Function prototype_ box. To fix this we need to define the input (output) parameters of the function. Go to the parameters tab and you will see a list of parameters that need to be added/configured. For each output and input parameter of your library you will need to add a name, type, and data type. Once this is done you can click _OK_ and you should have a standard looking Labview function that can be wired like any other native Labview function.
 
-![Figure 2](https://imgur.com/OjFdGKN)
+![Figure 2](https://imgur.com/OjFdGKN.png)
 
-![Figure 3](https://imgur.com/LjLhXv6)
+![Figure 3](https://imgur.com/LjLhXv6.png)
 
-![Figure 4](https://imgur.com/ctUcluM)
+![Figure 4](https://imgur.com/ctUcluM.png)
