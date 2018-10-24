@@ -1,5 +1,3 @@
-Welcome to the Slow-Controls wiki!
-
 ## Git tutorial
 
 Git is a distributed version control system for source code and package management. I will go thorough setting up a new repository from a local working directory. This tutorial is written with the idea that you have already created an account and repository on github. For more information check out:
@@ -32,7 +30,7 @@ When setting up a new git repository it is good (but optional) to adds some user
 
 `git config --global user.email octocat@email.com`
 
-Next we need to add an alias to a remote repository we would like to sync with:
+Next we need to add an alias to a remote repository we would like to sync with. This connects a remote repository like the one you just created to your local code base.
 
 `git remote add octocat https://github.com/octocat/octocat.git`
 
