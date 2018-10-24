@@ -14,15 +14,15 @@ In order to initialize the working directory as a git repository,
 
 `git init `
 
-and then add all the code we want tracked (in this case everything in the directory)
+This command creates a new local repository or initializes and existing one. It will create a .git/ directory and sub-directories that are used to manage the repository as well as a HEAD file that reference the master branch of the repository. We can then add all the code we want tracked (in this case everything in the directory),
 
 `git add * `
 
-This could be changed to
+This updates the index (a snapshot of the current working tree) using the current content found in the tree and prepares content to be staged for the next commit. Typically it adds the current content of existing paths but can be used to add only certain parts of the tree. To limit the add to only selected files, a list of files or a more restrictive wildcard can be used as follows,
 
 `git add <file1 .... file n>`
 
-if you wanted to track only a few files in a directory. You can determine what is being tracked using the command `git status`.
+You can determine what is being tracked for the next commit using the command `git status`.
 
 When setting up a new git repository it is good (but optional) to adds some user information:
 
@@ -30,7 +30,7 @@ When setting up a new git repository it is good (but optional) to adds some user
 
 `git config --global user.email octocat@email.com`
 
-Next we need to add an alias to a remote repository we would like to sync with. This connects a remote repository like the one you just created to your local code base.
+Next we need to add an alias to a remote repository we would like to sync with. This connects a remote repository like the one you just created to your local code base which we have defined as octocat.
 
 `git remote add octocat https://github.com/octocat/octocat.git`
 
